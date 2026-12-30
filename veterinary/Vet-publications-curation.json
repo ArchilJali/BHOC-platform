@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-16",
+  "updated": "2026-12-30",
   "purpose": "Curated, source-verified additions and metadata corrections layered over the preserved base veterinary bibliography.",
   "additions": [
     {
@@ -103,6 +103,58 @@
       "species_basis": "Study population is 48 anemic cats reported in a retrospective clinical study",
       "species": "Feline",
       "source_review_note": "Historical product-specific Oxyglobin use in 48 cats, PMID 18455461. Retrospective observational design; does not establish the efficacy or safety of a new BHOC formulation."
+    },
+    {
+      "species": "Ovine",
+      "species_tags": [
+        "Ovine"
+      ],
+      "metadata_checked": "2026-12-30",
+      "keywords": "Sheep, ovine, Vlahakes, exchange transfusion, blood replacement, OvineArchive",
+      "id": "bhoc-curated-20261230-1987",
+      "year": "1987",
+      "title": "Long term survival of sheep following massive blood replacement with a new blood substitute",
+      "authors": "Vlahakes GJ, Jacobs EE, Austen WG",
+      "journal": "Circulation 76(4 Part 2), IV50",
+      "metadata_status": "secondary_only",
+      "secondary_source_url": "https://eurekamag.com/research/028/648/028648954.php",
+      "source_review_note": "Bibliographic record only. The original page IV50 has not been examined. For the later publications, search OvineArchive.",
+      "institutions": [],
+      "affiliations": [],
+      "species_basis": "Sheep in the indexed title",
+      "publication_types": []
+    },
+    {
+      "species": "Ovine",
+      "species_tags": [
+        "Ovine"
+      ],
+      "metadata_checked": "2026-12-30",
+      "keywords": "Sheep, ovine, Vlahakes, exchange transfusion, blood replacement, OvineArchive, bovine hemoglobin, 2624806",
+      "id": "bhoc-curated-20261230-1989",
+      "year": "1989",
+      "title": "Efficacy of a new blood substitute based on ultra-pure polymerized bovine hemoglobulin. A preliminary report.",
+      "authors": "Vlahakes GJ, Lee R, Jacobs EE, Austen WG",
+      "journal": "European Journal of Cardio-Thoracic Surgery",
+      "pmid": "2624806",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/2624806/",
+      "doi": "10.1016/1010-7940(89)90034-1",
+      "doi_url": "https://doi.org/10.1016/1010-7940(89)90034-1",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/2624806/",
+      "institutions": [
+        "Massachusetts General Hospital"
+      ],
+      "affiliations": [
+        "Massachusetts General Hospital, Boston."
+      ],
+      "metadata_source": "PubMed",
+      "metadata_url": "https://pubmed.ncbi.nlm.nih.gov/2624806/",
+      "metadata_status": "matched",
+      "source_review_note": "1989, volume 3, issue 4, pages 353–354. Search OvineArchive for the related 1987, 1990 and 1995 records.",
+      "species_basis": "PubMed MeSH term Sheep",
+      "publication_types": [
+        "Journal Article"
+      ]
     }
   ],
   "overrides": {
@@ -139,6 +191,14 @@
       "species_basis": "Indexed feline clinical case series; 44 hypotensive cats",
       "species": "Feline",
       "source_review_note": "Metadata corrected 16 September 2026: the prior journal label 'Hb-200' was erroneous. PubMed identifies Journal of the American Veterinary Medical Association, 2011;238(7):909-914, DOI 10.2460/javma.238.7.909."
+    },
+    "bhoc-115": {
+      "keywords": "HBOC, efficacy, sheep, limitations, OvineArchive, 7559226",
+      "source_review_note": "Search OvineArchive for the four related sheep research records from 1987 to 1995. The reports describe distinct observations and should be read separately."
+    },
+    "bhoc-222": {
+      "keywords": "Hemopure, hemodynamics, oxygen transport, sheep, OvineArchive, 2391974",
+      "source_review_note": "Search OvineArchive for the four related sheep research records from 1987 to 1995. The reports describe distinct observations and should be read separately."
     }
   }
 }
